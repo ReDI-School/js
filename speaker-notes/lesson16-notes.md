@@ -56,6 +56,18 @@ Ideas that were shortened or taken out of `lesson16.md`, grouped by slide.
 - Even better: break down the tasks week by week to keep track of your progress and **get help in time if you're blocked**
 - Implement essential functionality, and if there's still time, implement the "nice to have" features
 
+## A prompt for a project plan
+- Slide added later; it puts the Project Strategy slide into practice by asking an AI chatbot to build the plan
+- The full prompt is on the slide in a smaller font (0.56em) – consider posting the text in Slack so learners can copy it
+- The "family health recording app" is only an example – learners swap in their own project idea
+- What makes the prompt work:
+  - States the skill level (total beginner: HTML, CSS, JavaScript basics) and the goal (a project to showcase skills)
+  - Gives the AI a role: a friendly coding mentor
+  - Asks to be **interviewed one step at a time**, with multiple-choice options, before getting a plan
+  - Names the topics to ask about: schedule & time, must-have vs. nice-to-have features, how data is saved (e.g. localStorage)
+  - Sets clear requirements for the plan: buffer time for debugging and busy days, a clear MVP "finish line", time at the end to polish with sample demo data
+- Privacy: don't use real family medical data in screenshots or demos – use sample data instead
+
 ## Projects from previous semesters
 - The five projects are GitHub repositories – open one live if there is time
 - Two projects are presented in more detail on the following slides
