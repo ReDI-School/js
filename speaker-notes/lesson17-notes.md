@@ -15,13 +15,16 @@ Timing: warm-up 5, peer review 18, exercise 10, self-review 5, AI 6, wrap-up 3. 
 - Four things you can do at the end: comment, respond, check your own code, use AI.
 - Point out: the last one says "without letting it think for you". We come back to it.
 
-**How we work today: the chat**
-- Explain the rule once: type, don't press Enter, wait for "go".
-- Why: if one person answers first, everyone copies. This keeps it honest.
+**How we work today: the chat** (no slide, say this before the agenda)
+- Everything today happens in the Zoom chat.
+- Explain the rule once: when I ask a question, type your answer but don't press Enter. Wait for "go", then everyone sends at once.
+- Why: if one person answers first, everyone copies. This way they think for themselves before they see other answers.
 - Tip: if the chat is quiet, call a name and ask them to read their answer aloud.
 
 **Agenda**
-- Just read the blocks and times. No recap of Lesson 16 today.
+- Just read the blocks. No recap of Lesson 16 today.
+- Times for you: warm-up 5, peer review 18, exercise 10, self-review 5, AI 6, wrap-up 3.
+- Show the final project deliverables only if students ask.
 
 **Experiment note**
 - One sentence: this is a new format, tell me what works and what doesn't.
@@ -34,9 +37,10 @@ Timing: warm-up 5, peer review 18, exercise 10, self-review 5, AI 6, wrap-up 3. 
 - "No theory yet. You already know how to read code. Just react."
 
 **Look at this code** (`numFriends ** ticketPrice`)
-- Give them 1 minute to type. Then "go".
+- Ask them to type their feedback in the chat but not press Enter. Give them 1 minute. Then "go".
 - Read 3 or 4 answers aloud. Most will say names or nothing at all.
 - Don't reveal yet.
+- Answer (for you): `**` is exponentiation, it should be `*`. With 2 and 2 both give 4, so the output hides the bug.
 
 **Reveal**
 - `2 ** 2` and `2 * 2` are both 4. The output looks right.
@@ -67,15 +71,17 @@ Timing: warm-up 5, peer review 18, exercise 10, self-review 5, AI 6, wrap-up 3. 
 - Analogy: checking a house. First does it stand? Then does the door open? Then is it easy to live in? Paint colour comes last.
 
 **Which level is this?** (off-by-one loop)
-- Give them 30 seconds. They type 1 to 4, then "go".
+- Give them 30 seconds. They type 1, 2, 3 or 4 in the chat, then "go".
 - Count the answers out loud. Most should say 1.
+- Answer: level 1, correctness. `i <= items.length` reads `items[3]`, which is `undefined`, so the total becomes `NaN`.
 
 **Level 1: off-by-one**
 - `<=` goes one step too far. Index 3 doesn't exist.
 - Analogy: fence posts. 3 gaps need 4 posts, but 3 posts need only 2 gaps. Counting from 0 or 1 is where it goes wrong.
 
 **Which level is this?** (`average`)
-- Same routine. Expect mixed answers, that's fine.
+- Same routine: type 1 to 4, then "go". Expect mixed answers, that's fine.
+- Answer: level 2, edge cases. The code is correct for normal input, but an empty array gives `0 / 0`, which is `NaN`.
 
 **Level 2: edge cases**
 - Empty list gives `0 / 0`, which is `NaN`.
@@ -83,7 +89,8 @@ Timing: warm-up 5, peer review 18, exercise 10, self-review 5, AI 6, wrap-up 3. 
 - Analogy: the average of no exam results isn't 0. There is simply no answer.
 
 **Which level is this?** (`f(x)`)
-- Quick. Most will see the name.
+- Quick, same routine. Most will see the name.
+- Answer: level 3, readability. It works, but `f` and `x` say nothing and `0.9` is a magic number.
 
 **Level 3: readability**
 - `f` says nothing. `0.9` is a magic number: a price tag without a label.
@@ -98,8 +105,9 @@ Timing: warm-up 5, peer review 18, exercise 10, self-review 5, AI 6, wrap-up 3. 
 - Point out the pattern: the better comment names the line, explains the effect, and asks a question.
 
 **Your turn: rewrite this comment**
-- 1 minute in the chat, then "go".
-- Pick two answers. Ask the class: is it specific? Is it about the code? Does it invite an answer?
+- They type their better version in the chat, 1 minute, then "go".
+- Pick two answers and improve them together. Ask the class: is it specific? Is it about the code? Does it invite an answer?
+- Example of a good rewrite: "I found this loop hard to follow, especially the condition on line 3. Could we give it a named variable, or split the loop into two steps? What do you think?"
 
 **Receiving feedback**
 - Short slide. The hard part of review is receiving, not giving.
@@ -111,12 +119,14 @@ Timing: warm-up 5, peer review 18, exercise 10, self-review 5, AI 6, wrap-up 3. 
 ## Exercise (10 min)
 
 **Step 1: be the reviewer** (5 min)
-- Read the instructions aloud. No AI.
-- Two comments each, typed but not sent. Give 3 minutes.
+- Read the instructions aloud. No AI. Use the levels and the good-comment rules.
+- Two comments each, typed in the chat but not sent. Give 3 minutes.
+- Answer (revealed two slides later): `i` starts at `1`, so `numbers[0]` is skipped, and there is no `return`, so the function returns `undefined`. Both level 1.
 
-**"Go", send your comments**
+**Step 1: check the comments** (the "go" slide)
+- Say "go": everyone sends their comments.
 - Read 3 or 4 aloud. Praise the specific ones.
-- Check each against: specific, about the code, respectful.
+- Check each against the three questions on the slide: specific, about the code, respectful.
 
 **Reveal: two bugs**
 - Loop starts at 1, so the first number is skipped.
@@ -124,7 +134,8 @@ Timing: warm-up 5, peer review 18, exercise 10, self-review 5, AI 6, wrap-up 3. 
 - Ask: who found both? Who found one? Both are fine.
 
 **Step 2: be the author** (4 min)
-- Now they switch sides. They answer a good comment with keep, change, or ask plus one sentence.
+- Now they switch sides. They answer the comment in the chat with keep, change, or ask plus one sentence. Then "go".
+- Expected answer: change. The reviewer is right, `i` should start at `0`, for example "Good catch, fixed: the loop now starts at 0." Ask is also fine if they want to confirm first. Keep is wrong here.
 - Most will say "change". Ask one student who answered "ask" what they would ask. That's a healthy habit.
 - Link back: remember the "it's the team's code" slide.
 
@@ -142,8 +153,9 @@ Timing: warm-up 5, peer review 18, exercise 10, self-review 5, AI 6, wrap-up 3. 
 - Test with boring inputs: `0`, empty list, `undefined`.
 
 **Try it: `findMax`**
-- 1 minute. Type findings, then "go".
+- 1 minute. They type their findings in the chat, then "go".
 - Hint if nobody finds it: what does it return for all negative numbers?
+- Answer: `max` starts at `0`, so `[-5, -2, -9]` returns `0` instead of `-2` (level 1). An empty array also returns `0` (level 2).
 
 **Reveal**
 - `max` starts at 0, so `[-5, -2, -9]` returns 0. Level 1.
@@ -184,7 +196,8 @@ Timing: warm-up 5, peer review 18, exercise 10, self-review 5, AI 6, wrap-up 3. 
 - This is called "shift left": catch problems as early as possible on the timeline. Each layer is cheaper than the one after it, and each catches different bugs.
 - Analogy: Swiss cheese. Every slice has holes. Stack enough slices and the holes don't line up.
 - The four bold terms: they add up, they don't replace each other.
-- Last question to the chat: one thing you will check in your own code before sharing. Read a few aloud, then thank them.
+- Last question to the chat: they type their answer, then "go". Read a few aloud, then thank them.
+- No single right answer. A good answer names one concrete check they can actually do, like the examples on the slide. Push back gently on vague ones like "check everything".
 
 **Additional resources**
 - Say they're optional. Recommend the GitHub and Google guides first.

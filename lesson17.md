@@ -22,25 +22,14 @@ After this lesson you can:
 
 ---
 
-### How we work today: the chat
+### Agenda
 
-- Everything today happens in the Zoom chat
-- When I ask a question, type your answer but **do not press Enter yet**
-- When I say "go", everyone sends at once
-- This way you think for yourself before you see other answers
-
----
-
-### Agenda (50 min)
-
-- Warm-up: review code cold (5 min)
-- Peer review: what to look for, how to comment (18 min)
-- Exercise: review a snippet in the chat (10 min)
-- Self-review (5 min)
-- AI as a second reviewer (6 min)
-- Wrap-up (3 min)
-
-Note: Recap of Lesson 16 is skipped. Show the final project deliverables only if students ask.
+- Warm-up: review code cold
+- Peer review: what to look for, how to comment
+- Exercise: review a snippet
+- Self-review
+- AI as a second reviewer
+- Wrap-up
 
 ---
 
@@ -57,10 +46,6 @@ No theory yet. Just read and react.
 ---
 
 Look at this code. What would you tell the author?
-
-Type your feedback in the chat, but don't press Enter yet. (1 min)
-
-Then "go": everyone sends.
 
 ```js
 let numFriends = 2;
@@ -110,7 +95,7 @@ In this order:
 
 ---
 
-Which level is this? Type 1, 2, 3 or 4 in the chat, then "go".
+Which level is this?
 
 ```js
 let items = [10, 20, 30];
@@ -131,7 +116,7 @@ Level 1, correctness: an off-by-one bug
 
 ---
 
-Which level is this? Type 1, 2, 3 or 4 in the chat, then "go".
+Which level is this?
 
 ```js
 function average(numbers) {
@@ -153,7 +138,7 @@ Level 2, edge cases: what if `numbers` is empty?
 
 ---
 
-Which level is this? Type 1, 2, 3 or 4 in the chat, then "go".
+Which level is this?
 
 ```js
 function f(x) {
@@ -202,10 +187,6 @@ Your turn: rewrite this comment
 
 > "This loop is a mess, fix it."
 
-Type your better version in the chat (1 min), then "go".
-
-I will pick two and we improve them together.
-
 ---
 
 ### Receiving feedback
@@ -221,9 +202,9 @@ I will pick two and we improve them together.
 
 <!-- .slide: id="exercise" -->
 
-### Exercise, step 1: be the reviewer (5 min)
+### Exercise, step 1: be the reviewer
 
-Review this code. No AI. Write 2 review comments in the chat: use the levels and the good-comment rules. Don't press Enter yet.
+Review this code. What two comments would you leave?
 
 ```js
 function countEven(numbers) {
@@ -238,9 +219,11 @@ function countEven(numbers) {
 
 ---
 
-Exercise, step 1: "go", send your comments
+Exercise, step 1: check the comments
 
-I will read some aloud. Listen for: is it specific, about the code, and respectful?
+- Is it specific?
+- Is it about the code?
+- Is it respectful?
 
 ---
 
@@ -251,13 +234,13 @@ Reveal: two bugs, both level 1
 
 ---
 
-### Exercise, step 2: be the author (4 min)
+### Exercise, step 2: be the author
 
 You wrote `countEven`. A reviewer gave you this comment:
 
 > "Does the loop skip the first element? I think `i` should start at `0`."
 
-Answer in the chat with **keep**, **change**, or **ask**, plus one sentence. Then "go".
+Your answer: **keep**, **change**, or **ask**, and why?
 
 ---
 
@@ -278,9 +261,7 @@ Before you hand over your code, be your own first reviewer.
 
 ---
 
-Try it: self-review this code in 1 minute
-
-Type your findings in the chat, then "go".
+Try it: self-review this code
 
 ```js
 function findMax(numbers) {
@@ -350,11 +331,9 @@ Use code from your final project:
 
 <!-- .slide: id="wrap-up" -->
 
-### Wrap-up (3 min)
+### Wrap-up
 
 Different checks catch different problems: <mark>**self-review**</mark>, <mark>**testing**</mark>, <mark>**peer review**</mark>, <mark>**AI**</mark>. They add up, they do not replace each other.
-
-Last question. Type your answer in the chat, then "go":
 
 **What is the one thing you will check in your own code before you share it?**
 
